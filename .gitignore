@@ -1,0 +1,22 @@
+# Generated compiler artifacts — regenerate with the commands in each module.
+*.ll
+*.bc
+*.s
+*.o
+*.dot
+*.png
+# but keep hand-written source IR examples that are part of the lessons
+!06-backend-codegen/examples/add.ll
+!06-backend-codegen/examples/hello.ll
+
+# C++ build artifacts (modules 03, 05)
+*.dylib
+*.so
+build/
+03-cpp-and-irbuilder/examples/build_ir
+05-writing-a-pass/examples/sample.ll
+
+# compiled binaries
+09-capstone/capstone
+hello
+a.out
